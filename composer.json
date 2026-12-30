@@ -1,0 +1,21 @@
+{
+    "name": "launchyay/statamic-before-launch",
+    "description": "Before You Launch: reads the content, menus, forms and settings of a Statamic site and names what visitors would trip over.",
+    "keywords": ["statamic", "addon", "launch", "checklist", "content", "broken links"],
+    "homepage": "https://launchyay.com",
+    "license": "MIT",
+    "authors": [{"name": "LaunchYay", "homepage": "https://launchyay.com"}],
+    "support": {"source": "https://github.com/LaunchYay/statamic-before-launch", "issues": "https://github.com/LaunchYay/statamic-before-launch/issues"},
+    "require": {
+        "php": "^8.2",
+        "statamic/cms": "^5.0|^6.0"
+    },
+    "autoload": {"psr-4": {"LaunchYay\\BeforeLaunch\\": "src/"}},
+    "extra": {
+        "statamic": {
+            "name": "Before You Launch",
+            "description": "Names what visitors would trip over on your site: filler text, links to pages that aren't there, forms that reach nobody."
+        },
+        "laravel": {"providers": ["LaunchYay\\BeforeLaunch\\ServiceProvider"]}
+    }
+}
